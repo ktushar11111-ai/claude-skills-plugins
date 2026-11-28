@@ -1,0 +1,16 @@
+{
+  "name": "adcopilot-claude-plugin",
+  "description": "AdCopilot for Claude Code: the AI agent that runs your Google Ads, with Google Analytics, Google Search Console and Google Tag Manager in the same chat, plus the steps the connector cannot take for you.",
+  "owner": {
+    "name": "Atromx Intelligence",
+    "url": "https://adcopilot.cloud"
+  },
+  "plugins": [
+    {
+      "name": "adcopilot",
+      "source": "./",
+      "description": "The AI agent that runs your Google Ads, with Google Analytics, Google Search Console and Google Tag Manager in your AI client, and the manual steps spelled out.",
+      "category": "Marketing"
+    }
+  ]
+}

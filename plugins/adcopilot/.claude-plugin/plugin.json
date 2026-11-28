@@ -1,0 +1,39 @@
+{
+  "name": "adcopilot",
+  "version": "0.2.13",
+  "description": "The AI agent that runs your Google Ads. Audit wasted spend, mine search terms, build campaigns and fix conversion tracking, with Google Analytics, Google Search Console and Google Tag Manager live in the same chat. AdCopilot proposes each change first. For a hard stop, set your AI client to ask before AdCopilot's write tools: Needs approval in Claude; in Cursor, use the Allowlist run mode and keep them off the allowlist (Cursor's cloud agents never ask). AdCopilot never deletes anything but a negative keyword.",
+  "author": {
+    "name": "Atromx Intelligence",
+    "url": "https://adcopilot.cloud"
+  },
+  "homepage": "https://adcopilot.cloud",
+  "privacyPolicyUrl": "https://adcopilot.cloud/privacy",
+  "documentationUrl": "https://adcopilot.cloud/docs",
+  "termsOfServiceUrl": "https://adcopilot.cloud/terms",
+  "repository": "https://github.com/AtromxIntelligence/adcopilot-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "google-ads-agent",
+    "google-ads-audit",
+    "ppc",
+    "paid-search",
+    "search-ads",
+    "performance-max",
+    "wasted-ad-spend",
+    "negative-keywords",
+    "search-terms",
+    "conversion-tracking",
+    "google-analytics",
+    "ga4",
+    "google-search-console",
+    "search-console",
+    "google-tag-manager",
+    "tag-manager",
+    "adcopilot",
+    "ai-agent",
+    "mcp"
+  ],
+  "displayName": "AdCopilot for Google Ads, Google Analytics, Google Search Console & Google Tag Manager",
+  "icon": "./.claude-plugin/icon.png"
+}

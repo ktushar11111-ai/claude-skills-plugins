@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Local Claude Code state — never part of the plugin
+.claude/settings.local.json
+
+# Local evaluation output — never part of the plugin
+evals/results/
+
+# Python's compiled caches (the tests' own runs) — never part of the plugin
+__pycache__/
+*.py[cod]

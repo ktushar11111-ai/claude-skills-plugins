@@ -1,8 +1,8 @@
 # Ads by Tushar — Claude Skills & Plugins (adsbytushar)
 
-The Claude skills and plugins I use every day at **[Ads by Tushar](https://adsbytushar.com)** (adsbytushar) to run Google Ads, find leads and make social content for service-based and home businesses in the USA, UK and Europe.
+The Claude skills and plugins I use, build and create at **[Ads by Tushar](https://adsbytushar.com)** (adsbytushar) to run Google Ads, find leads and make social content for service-based and home businesses in the USA, UK and Europe.
 
-Built by **Touhidul Islam Tushar**, Google Ads specialist since 2019.
+Curated by **Touhidul Islam Tushar**, Google Ads specialist since 2019. Some skills here I built myself; others are made by other creators and I use them in my work.
 
 - Website: [adsbytushar.com](https://adsbytushar.com)
 - LinkedIn: [linkedin.com/in/adsbytushar](https://www.linkedin.com/in/adsbytushar)
@@ -110,4 +110,4 @@ Built by **Touhidul Islam Tushar**, Google Ads specialist since 2019.
 | [x-thread-strategy](skills/x-thread-strategy) | Use when a real lesson, analysis, launch explanation, or resource needs a structured X thread rather than a single post. Trigger phrases inc… |
 
 ## Credits
-Third-party plugins keep their original licenses (MIT/Apache) and authors, shown in each plugin's `plugin.json`. Anthropic's proprietary built-in skills are not included.
+Skills and plugins made by other creators belong to their original authors and keep their original licenses. Plugin authors and licenses are listed in each plugin's `plugin.json` and `LICENSE`. Anthropic's proprietary built-in skills are not included.

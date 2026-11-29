@@ -9,6 +9,15 @@ Curated by **Touhidul Islam Tushar**, Google Ads specialist since 2019. Some ski
 - Instagram / X / Threads: @adsbytushar
 - Book a free call: [zcal.co/ppctushar/freecall](https://zcal.co/ppctushar/freecall)
 
+## Download everything in one file
+
+**[Download adsbytushar.plugin](https://github.com/ktushar11111-ai/adsbytushar-claude-skills/raw/main/download/adsbytushar.plugin)** (same file as a zip: [adsbytushar.zip](https://github.com/ktushar11111-ai/adsbytushar-claude-skills/raw/main/download/adsbytushar.zip))
+
+One plugin with all 132 skills: the 81 skills below plus every skill from the 5 plugins.
+
+- **Claude app (desktop / claude.ai):** open Customize → Plugins → upload the file, or drop it into a Claude chat and press Install.
+- **Claude Code:** unzip it and run `claude --plugin-dir ./adsbytushar`, or use the one-command install below.
+
 ## Install
 
 ### Claude Code (one command)

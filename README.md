@@ -1,6 +1,13 @@
-# Claude Skills & Plugins — Ads by Tushar
+# Ads by Tushar — Claude Skills & Plugins (adsbytushar)
 
-My working set of Claude skills and plugins for Google Ads, lead generation and social content.
+The Claude skills and plugins I use every day at **[Ads by Tushar](https://adsbytushar.com)** (adsbytushar) to run Google Ads, find leads and make social content for service-based and home businesses in the USA, UK and Europe.
+
+Built by **Touhidul Islam Tushar**, Google Ads specialist since 2019.
+
+- Website: [adsbytushar.com](https://adsbytushar.com)
+- LinkedIn: [linkedin.com/in/adsbytushar](https://www.linkedin.com/in/adsbytushar)
+- Instagram / X / Threads: @adsbytushar
+- Book a free call: [zcal.co/ppctushar/freecall](https://zcal.co/ppctushar/freecall)
 
 ## Install
 - **Skill:** zip a folder from `skills/` and upload it in Claude → Settings → Capabilities → Skills, or copy it to `~/.claude/skills/`.

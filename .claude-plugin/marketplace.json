@@ -1,0 +1,41 @@
+{
+  "name": "adsbytushar",
+  "description": "Ads by Tushar (adsbytushar) Claude skills and plugins for Google Ads, lead generation and social content",
+  "owner": {
+    "name": "Touhidul Islam Tushar",
+    "url": "https://adsbytushar.com"
+  },
+  "plugins": [
+    {
+      "name": "adsbytushar-skills",
+      "source": "./",
+      "description": "81 Claude skills for Google Ads, lead generation, LinkedIn/Instagram/YouTube content and outreach, curated by Ads by Tushar",
+      "category": "marketing"
+    },
+    {
+      "name": "adcopilot",
+      "source": "./plugins/adcopilot",
+      "description": "The AI agent that runs your Google Ads. Audit wasted spend, mine search terms, build campaigns and fix conversion tracking, with Google Analytics, Google Search Console and Google Tag Manager live in "
+    },
+    {
+      "name": "instagram-agent",
+      "source": "./plugins/instagram-agent",
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 hook formulas with a scored hook and a timed beat sheet, a research skill that finds what is working in your niche and ranks it by ou"
+    },
+    {
+      "name": "linkedin-agent",
+      "source": "./plugins/linkedin-agent",
+      "description": "Eleven Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, DMs, inbox triage, carousels, repurposing, audits, and a humanizer that str"
+    },
+    {
+      "name": "marketing",
+      "source": "./plugins/marketing",
+      "description": "Create content, plan campaigns, and analyze performance across marketing channels. Maintain brand voice consistency, track competitors, and report on what's working."
+    },
+    {
+      "name": "youtube-agent",
+      "source": "./plugins/youtube-agent",
+      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention rea"
+    }
+  ]
+}

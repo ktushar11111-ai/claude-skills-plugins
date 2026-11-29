@@ -1,0 +1,16 @@
+{
+  "name": "adsbytushar-skills",
+  "version": "1.0.0",
+  "description": "81 Claude skills for Google Ads, lead generation, LinkedIn/Instagram/YouTube content and outreach, curated by Ads by Tushar",
+  "author": {
+    "name": "Touhidul Islam Tushar",
+    "url": "https://adsbytushar.com"
+  },
+  "homepage": "https://github.com/ktushar11111-ai/adsbytushar-claude-skills",
+  "repository": "https://github.com/ktushar11111-ai/adsbytushar-claude-skills",
+  "keywords": [
+    "adsbytushar",
+    "google-ads",
+    "claude-skills"
+  ]
+}

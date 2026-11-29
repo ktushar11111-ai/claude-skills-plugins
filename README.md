@@ -10,8 +10,35 @@ Curated by **Touhidul Islam Tushar**, Google Ads specialist since 2019. Some ski
 - Book a free call: [zcal.co/ppctushar/freecall](https://zcal.co/ppctushar/freecall)
 
 ## Install
-- **Skill:** zip a folder from `skills/` and upload it in Claude → Settings → Capabilities → Skills, or copy it to `~/.claude/skills/`.
-- **Plugin:** copy a folder from `plugins/` to your Claude Code plugins directory, or install from the original repo linked below.
+
+### Claude Code (one command)
+
+Add this repo as a plugin marketplace:
+
+```
+/plugin marketplace add ktushar11111-ai/adsbytushar-claude-skills
+```
+
+Then install what you want:
+
+```
+/plugin install adsbytushar-skills@adsbytushar     # all 81 skills
+/plugin install adcopilot@adsbytushar
+/plugin install linkedin-agent@adsbytushar
+/plugin install instagram-agent@adsbytushar
+/plugin install youtube-agent@adsbytushar
+/plugin install marketing@adsbytushar
+```
+
+Or run `/plugin` and pick from the list.
+
+### Claude app (claude.ai / desktop)
+
+1. Download this repo: **Code → Download ZIP**, then unzip it.
+2. Pick a skill folder from `skills/` (for example `skills/google-ads-audit`) and zip that one folder.
+3. In Claude go to **Settings → Capabilities → Skills → Upload skill** and upload the zip.
+
+Repeat for each skill you want.
 
 ## Plugins
 

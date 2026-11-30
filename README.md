@@ -15,6 +15,7 @@ Curated by **Touhidul Islam Tushar**, Google Ads specialist since 2019. Some ski
 
 One plugin with all 132 skills: the 81 skills below plus every skill from the 5 plugins.
 
+- **Claude app, skills only (works on any account with Skills on):** download [adsbytushar-all-skills.zip](https://github.com/ktushar11111-ai/adsbytushar-claude-skills/raw/main/download/adsbytushar-all-skills.zip) and upload it once in Settings → Capabilities → Skills. All 132 skills come in as one skill.
 - **Claude app (desktop / claude.ai):** open Customize → Plugins → upload the file, or drop it into a Claude chat and press Install.
 - **Claude Code:** unzip it and run `claude --plugin-dir ./adsbytushar`, or use the one-command install below.
 
